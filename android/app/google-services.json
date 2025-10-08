@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "193864081571",
+    "project_id": "edutrack-admin",
+    "storage_bucket": "edutrack-admin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193864081571:android:6b1fc46be5fc93c7e61f16",
+        "android_client_info": {
+          "package_name": "com.example.edutrack_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4dI8nKu8-3_BVA-M47d5nL3wp5VQndlM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193864081571:android:e90811579dfe0fbce61f16",
+        "android_client_info": {
+          "package_name": "com.example.parents_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4dI8nKu8-3_BVA-M47d5nL3wp5VQndlM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

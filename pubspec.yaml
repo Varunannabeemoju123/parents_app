@@ -1,0 +1,46 @@
+name: parents_app
+description: "A Flutter app for parents to view student reports."
+publish_to: 'none' # Private package
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase dependencies
+  firebase_core: ^4.1.1
+  firebase_auth: ^6.1.0
+  cloud_firestore: ^6.0.2
+
+  # Google Sign-In
+  google_sign_in: ^7.2.0
+
+  # Cupertino icons for iOS styling
+  cupertino_icons: ^1.0.8
+
+  # Optional: State management (if you plan to use it later)
+  provider: ^6.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment and add your assets here
+  # assets:
+  #   - assets/images/
+
+  # Fonts example
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+#       - asset: fonts/Schyler-Italic.ttf
+#         style: italic
